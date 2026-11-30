@@ -2,7 +2,8 @@
 Reverse proxy
 Spring testcontainers
 Spring ai
-Srpint integrtion
+Spring integration?
+Spring Lambdasafe
 
 
 Rust - programmeringssprog

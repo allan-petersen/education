@@ -24,9 +24,9 @@ S023-Provider2Epic
 3. S020 JUnit tests.
 4. Mangler "Import started message" ved start af import fra status side.
 
-
-
-S103-DRP2Epic: Kommer der et svar, når DPR er nede eller giver status kode -9? Se SLG 5534438 post #7.
+S103-DRP2Epic
+=============
+Kommer der et svar, når DPR er nede eller giver status kode -9? Se SLG 5534438 post #7.
 
 S401-Epic2PRO
 =============
@@ -73,12 +73,30 @@ I S060 aftaler har jeg problemer med, at Java 8 ikke kan læse det nye Region Ø
 
 10. QfddServiceTest1.testGetExternalQfddDocumentNew virker ikke på byggeserver
 
+S020-SPO2Epic
+=============
+Ydere med flere lokationer (INC3196998 yder 506877).
 
-S020-SPO2Epic: Ydere med flere lokationer (INC3196998 yder 506877).
+S200-ADTReceiver
 
+NEW - hospitalCode
 Oprydning i epic_visit, epic_visit_his og epic_forloebselement
-	Fjern alle rækker ældre end en vis dato - undtagen 1 for et giver cpr nummer.
+	Fjern alle rækker ældre end en vis dato - undtagen 1 pr. hospital for et giver cpr nummer.
+	
+	select distinct cpr from table
+	loop cpr
+	   select epic_vist where cpr = [CPR] and updated < [DATE] order by hospitalCode, updated desc;
+	   loop hospitals 
+	      loop hospital
+	         skip first row
+		     delete the rest of the rows
+           end loop -- hospital
+           commit		   
+	   end loop -- hospitals
+	   select epic_vist where cpr = [CPR] and regionCode = 1085 and updated < [DATE] order by updated desc;
+    end loop -- cpr
 
+OLD - regionCode 
 	select distinct cpr from table
 	loop cpr
 	   select epic_vist where cpr = [CPR] and regionCode = 1084 and updated < [DATE] order by updated desc;
@@ -94,7 +112,13 @@ Oprydning i epic_visit, epic_visit_his og epic_forloebselement
 	   commit
     end loop -- cpr
 
-
+S200-ADTReceiver
+================
+Omlægning til ik-common5.
+ConfigAutiwiere
+Invalid ActiveMQ testTODO
+Start lokaltIbntegration -test (real AMQ)
+po_hospital -> ik-common5
 
 S200-ADTReceiver: Finishedtomasterorgid i epic_visit og epic_visit_his indeholder i dag en dato. Værdien bør væare en masterOrgId, når den er udfyldt.
 S200-ADTReceiver: Rettelse A40 - A28 on the source patient
