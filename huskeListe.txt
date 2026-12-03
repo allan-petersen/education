@@ -8,14 +8,27 @@
 6.  OK. IntegrationTests
 7.  OK. Ret custodian. Borgervænget 7 i resultater
 8.  OK. Region Øst certifikatet
-9   Test. Opret SIU i Øst
-10.  Test. Opret ADT. Skift masterOrgId med A08 - FØR TEST
+9   OK. Test. Opret SIU i Øst
+10. Test. Opret ADT. Skift masterOrgId med A08 - FØR TEST
 11. Test. Opret SIU. Skift masterOrgId med A08 - FØR TEST
 12. Test. sensitive afsnit
 13. TODOS
-14. Nye masterOrgiIds i test filer?
-15. Lokal kørsel af all tests låser database. Check mock "use real service"
-16. XDS warnings i S060 log
+14. Fjern ikke gyldig
+15. Nye masterOrgiIds i test filer?
+16. Lokal kørsel af all tests låser database. Check mock "use real service"
+17. XDS warnings i S060 log
+18. Change S060:
+Stop filer 597710
+Stop filer 597500
+Kontroller, at S060 køerne er tomme.
+Stop S060
+Kør database script
+Installer Region Øst certifikat
+Deploy og start integration S060
+Start filer 597500
+Start filer 597710
+Kontroller NSP
+Kontroller sundhed.dk
 
 S023-Provider2Epic
 ==================
