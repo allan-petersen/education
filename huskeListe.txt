@@ -32,11 +32,29 @@ Start filer 597710
 Kontroller NSP
 Kontroller sundhed.dk
 
+S020-SPO2Epic
+=============
+1. Ny xsd fil.
+2. Hvor lang til tager in RSJ request og en RH request.
+3. Hvornår er der mange requests?
+4. EMP-49 = REGSJ Region code to EMP User Login Domain mapping user.login.domain=084=REGIONH,085=REGSJ. UÆNDRET
+5. EMP-29280 REPORTING AUTHORIZED SERVICE AREA = REGION SJÆLLAND [20] - Spørg Jens Reise. Skal nok sættes til REGION ØSTDANMARK.
+6. EMP-48 AUTHENTICATION CONFIGURATION = ADFS_REGIONSJ_01 UÆNDRET
+7. domain.prefix=REGIONH\\ for lokale brugere
+8. Per. Mapning mellem SPO og SP af Hospital Area og Hospital i EMP-82115 (Rapport selection Criteria) baseres på headunits (Hospital) fra employment i userstructure og mapping listerne emp_rapportudv_hospital og emp_rapportudv_hospital_area.
+6. EMP-17460 USER CUSTOM DICTIONARY FILES = \\SPREGNAS01\SP-Dictionaries$\KTAN.tlx
+9. SER-810 ADT ADMITTING PROVIDER SERVICE AREA = REGION SJÆLLAND og REGION ØSTDANMARK
+10. SER-850 ADT ADMITTING PROVIDER SERVICE AREA = REGION SJÆLLAND og REGION ØSTDANMARK
+11. SER-1610 SERVICE AREA = REGION SJÆLLAND og REGION ØSTDANMARK
+12.SER-1650 REFERRAL SOURCE SERVICE AREA = REGION SJÆLLAND og REGION ØSTDANMARK
+13.Test
+14.S020 JUnit tests.
+
 S023-Provider2Epic
 ==================
 1. TST. Checkduplicates og Incident request på soft delete.
 2. SOR_SER unique. Opret constraint. 1001 fejl til Workqueue og mail.
-3. S020 JUnit tests.
+3. S020 JUnit tests. Opret opgave.
 4. Mangler "Import started message" ved start af import fra status side.
 
 S103-DRP2Epic
@@ -88,9 +106,7 @@ I S060 aftaler har jeg problemer med, at Java 8 ikke kan læse det nye Region Ø
 
 10. QfddServiceTest1.testGetExternalQfddDocumentNew virker ikke på byggeserver
 
-S020-SPO2Epic
-=============
-Ydere med flere lokationer (INC3196998 yder 506877).
+
 
 S200-ADTReceiver
 
