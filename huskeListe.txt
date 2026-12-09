@@ -1,23 +1,7 @@
 ﻿S060-Appointment2NSP
 ====================
-1.  OK. Nyt cvr nummer
-2.  OK. Fjern lokalt certifikat
-3.  OK. Keystorename
-4.  OK. Sensitive afsnit
-5.  OK. Skal database skiftes
-6.  OK. IntegrationTests
-7.  OK. Ret custodian. Borgervænget 7 i resultater
-8.  OK. Region Øst certifikatet
-9   OK. Test. Opret SIU i Øst
-10. OK. Test. Opret ADT. Skift masterOrgId med A08 - FØR TEST
-11. OK. Test. Opret SIU. Skift masterOrgId med A08 - FØR TEST
-12. OK. Test. sensitive afsnit
-13. OK. Nye masterOrgiIds i test filer?
-14. TODOS
-15. Fjern ikke gyldig (TEST)
-16. Lokal kørsel af all tests låser database. Check mock "use real service"
-17. XDS warnings i S060 log
-18. Change S060:
+1. XDS warnings i S060 log. Tilføjet til story: SFSTRY0178063
+2. Change S060:
 Kør database script1
 Tilret database script2
 Stop filer 597710
@@ -29,8 +13,10 @@ Installer Region Øst certifikat
 Deploy og start integration S060
 Start filer 597500
 Start filer 597710
-Kontroller NSP
-Kontroller sundhed.dk
+Kontroller NSP (Kun muligt i test)
+Kontroller sundhed.dk (Kun muligt i test)
+3. Pull request
+4. Release
 
 S020-SPO2Epic
 =============
