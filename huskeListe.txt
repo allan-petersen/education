@@ -1,22 +1,7 @@
 ﻿S060-Appointment2NSP
 ====================
 1. XDS warnings i S060 log. Tilføjet til story: SFSTRY0178063
-2. Change S060:
-Kør database script1
-Tilret database script2
-Stop filer 597710
-Stop filer 597500
-Kontroller, at S060 køerne er tomme.
-Stop S060
-Kør database script
-Installer Region Øst certifikat
-Deploy og start integration S060
-Start filer 597500
-Start filer 597710
-Kontroller NSP (Kun muligt i test)
-Kontroller sundhed.dk (Kun muligt i test)
-3. Pull request
-4. Release
+2. Release
 
 S020-SPO2Epic
 =============
@@ -35,6 +20,14 @@ S020-SPO2Epic
 12.SER-1650 REFERRAL SOURCE SERVICE AREA = REGION SJÆLLAND og REGION ØSTDANMARK
 13.Test
 14.S020 JUnit tests.
+
+S200-ADTReceiver
+================
+Opdatret dokumentation drø
+
+S062-Appointment2Nsp
+====================
+Opdatret dokumentation drø
 
 S023-Provider2Epic
 ==================
@@ -132,7 +125,7 @@ OLD - regionCode
 S200-ADTReceiver
 ================
 Omlægning til ik-common5.
-ConfigAutiwiere
+Config Autowire
 Invalid ActiveMQ testTODO
 Start lokaltIbntegration -test (real AMQ)
 po_hospital -> ik-common5
