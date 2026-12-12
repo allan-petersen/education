@@ -20,6 +20,8 @@ S020-SPO2Epic
 12.SER-1650 REFERRAL SOURCE SERVICE AREA = REGION SJÆLLAND og REGION ØSTDANMARK
 13.Test
 14.S020 JUnit tests.
+15.Test med user
+16.SPOImport_20261212.xsd til server 
 
 S200-ADTReceiver
 ================
