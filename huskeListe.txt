@@ -5,31 +5,24 @@
 
 S020-SPO2Epic
 =============
-1. Ny xsd fil.
-2. Hvor lang til tager in RSJ request og en RH request.
-3. Hvornår er der mange requests?
-4. EMP-49 = REGSJ Region code to EMP User Login Domain mapping user.login.domain=084=REGIONH,085=REGSJ. UÆNDRET
-5. EMP-29280 REPORTING AUTHORIZED SERVICE AREA = REGION SJÆLLAND [20] - Spørg Jens Reise. Skal nok sættes til REGION ØSTDANMARK.
-6. EMP-48 AUTHENTICATION CONFIGURATION = ADFS_REGIONSJ_01 UÆNDRET
-7. domain.prefix=REGIONH\\ for lokale brugere
-8. Per. Mapning mellem SPO og SP af Hospital Area og Hospital i EMP-82115 (Rapport selection Criteria) baseres på headunits (Hospital) fra employment i userstructure og mapping listerne emp_rapportudv_hospital og emp_rapportudv_hospital_area.
-6. EMP-17460 USER CUSTOM DICTIONARY FILES = \\SPREGNAS01\SP-Dictionaries$\KTAN.tlx
-9. SER-810 ADT ADMITTING PROVIDER SERVICE AREA = REGION SJÆLLAND og REGION ØSTDANMARK
-10. SER-850 ADT ADMITTING PROVIDER SERVICE AREA = REGION SJÆLLAND og REGION ØSTDANMARK
-11. SER-1610 SERVICE AREA = REGION SJÆLLAND og REGION ØSTDANMARK
-12.SER-1650 REFERRAL SOURCE SERVICE AREA = REGION SJÆLLAND og REGION ØSTDANMARK
-13.Test
-14.S020 JUnit tests.
-15.Test med user
-16.SPOImport_20261212.xsd til server 
+1. Requests dag 2. 
+2. S020 JUnit tests.
+3. Source system enum: CBAS, IDM i steder for 084 og 085
+4. Region Sjælland MasterOrgIds i test filer skal opdateres
+5. Kommentar i integration tests
+6. Test med user
+7. Pull request
+8. Release og deploy på test 
+
+Users: 084TTTI0001 og 085TTTTI0003
 
 S200-ADTReceiver
 ================
-Opdatret dokumentation drø
+Opdater dokumentation drø
 
 S062-Appointment2Nsp
 ====================
-Opdatret dokumentation drø
+Opdater dokumentation drø
 
 S023-Provider2Epic
 ==================
@@ -37,6 +30,7 @@ S023-Provider2Epic
 2. SOR_SER unique. Opret constraint. 1001 fejl til Workqueue og mail.
 3. S020 JUnit tests. Opret opgave.
 4. Mangler "Import started message" ved start af import fra status side.
+5. fORBEDRING AF TEST HIERARKI. Se S020
 
 S103-DRP2Epic
 =============
