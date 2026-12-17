@@ -13,6 +13,7 @@ S020-SPO2Epic
 6. Test med user
 7. Pull request
 8. Release og deploy på test 
+9. REGION_CODE før 1-1-2027
 
 Users: 084TTTI0001 og 085TTTTI0003
 
