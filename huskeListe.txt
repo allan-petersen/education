@@ -5,7 +5,7 @@
 
 S020-SPO2Epic
 =============
-1. Requests dag 2. 
+0. ProviderRouteTest.testInvalidXML. HL7 file encoding, line termination 
 2. S020 JUnit tests.
 3. Source system enum: CBAS, IDM i steder for 084 og 085
 4. Region Sjælland MasterOrgIds i test filer skal opdateres
